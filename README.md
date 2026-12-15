@@ -2,7 +2,7 @@
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@suno_download_bot-2CA5E0?logo=telegram)](https://t.me/suno_download_bot?start=s_gh)
 
-**AI Music** (@suno_download_bot) downloads tracks from AI music generators — Suno and others. MP3 with cover art.
+**AI Music** (@suno_download_bot) downloads tracks from AI music generators — Suno and Udio. MP3 with cover art.
 
 **Bot:** [@suno_download_bot](https://t.me/suno_download_bot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-download.html
 
@@ -259,7 +259,7 @@ https://t.me/suno_download_bot.
 
 ## Features
 
-- Suno and other AI generators
+- Suno and Udio
 - MP3
 - 10 tracks per day, free
 - No registration
@@ -269,7 +269,7 @@ https://t.me/suno_download_bot.
 ## FAQ
 
 **Which generators are supported?**
-Suno and other AI music services.
+Suno and Udio.
 
 **What formats?**
 MP3.
