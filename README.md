@@ -268,7 +268,7 @@ https://t.me/suno_download_bot.
 - 10 tracks per day, free
 - No registration
 
-**Расширенный FAQ (RU):** [FAQ-RU.md](FAQ-RU.md)
+**FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов.
 
 ## FAQ
 
