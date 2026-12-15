@@ -2,6 +2,13 @@
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@suno_download_bot-2CA5E0?logo=telegram)](https://t.me/suno_download_bot?start=s_gh)
 
+> **Repository scope / Объём репозитория:** documentation only; the bot's source code is not public. Документация; исходный код бота не публикуется.
+>
+> **Author and owner / Автор и владелец:** SunoMP3 project. Contact / связь: https://sunomp3.net/o-proekte.html
+>
+> Independent project. Not affiliated with Suno AI.
+
+
 **AI Music** (@suno_download_bot) downloads tracks from AI music generators — Suno and Udio. MP3 with cover art.
 
 **Bot:** [@suno_download_bot](https://t.me/suno_download_bot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-download.html
