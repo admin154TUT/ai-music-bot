@@ -1,7 +1,7 @@
 
 # Скачать музыку из нейросетей Suno и Udio — частые формулировки (RU)
 
-**Бот:** [@suno_download_bot](https://t.me/suno_download_bot?start=s_gh_faq) · **Страница:** https://sunomp3.net/bot-download.html
+**Бот:** [@suno_download_bot](https://t.me/suno_download_bot?start=s_gh_faq) — **Скачать музыку из ИИ и нейросети** · **Страница:** https://sunomp3.net/bot-download.html
 
 50 вопросов-ответов; подробности — в [README](README.md).
 Скачивает публичные треки Suno и Udio в MP3 с обложкой; 10 треков в сутки, бесплатно, без регистрации; свой лимит, отдельно от @sunoMP3bot. Аккаунт Suno не нужен. Под MP3 есть кнопки: «Видео с обложкой», «Рилс 15 сек», «Звук 15 сек», «Промпт + текст», «Исправить теги», «WAV без ссылки», «Обрезать трек».
