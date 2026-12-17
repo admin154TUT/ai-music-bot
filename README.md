@@ -1,4 +1,4 @@
-# AI Music — скачать музыку из Suno и Udio в Telegram
+# Скачать музыку из ИИ и нейросети — @suno_download_bot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@suno_download_bot-2CA5E0?logo=telegram)](https://t.me/suno_download_bot?start=s_gh_readme)
 
