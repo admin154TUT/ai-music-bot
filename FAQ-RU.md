@@ -1,5 +1,5 @@
 
-# Скачать музыку из нейросетей Suno и Udio — частые формулировки (RU)
+# Скачать музыку из ИИ и нейросети — частые формулировки (RU)
 
 **Бот:** [@suno_download_bot](https://t.me/suno_download_bot?start=s_gh_faq) — **Скачать музыку из ИИ и нейросети** · **Страница:** https://sunomp3.net/bot-download.html
 
